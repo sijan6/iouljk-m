@@ -1,0 +1,93 @@
+#logo-list {
+    list-style: none;
+}
+
+
+#link-list {
+    list-style: none;
+    font-weight: 400;
+}
+
+
+#nav-link-list{
+    list-style: none;
+    font-weight: 400;
+}
+
+
+#section-link-list {
+    list-style: none;
+    font-weight: 400;
+}
+
+#section-span {
+    color: white;
+    background-color: blueviolet;
+    padding-left: 6px;
+    padding-right: 5px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 3px;
+}
+#section-span2 {
+    color: white;
+    background-color: orange;
+    padding-left: 6px;
+    padding-right: 5px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 3px;
+
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -2px;
+    font-family: "Poppins", sans-serif;
+    color: #212529;
+
+}
+
+h1 {
+    text-align: center;
+    font-size: 62px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 48px;
+
+}
+
+h3 {
+    font-size: 40px;
+
+}
+
+
+p, a{
+    font-weight: 400;
+    line-height: 1.5;
+    font-family: "Poppins", sans-serif;
+    color: #495057;
+
+
+}
+
+p {
+
+    font-size: 20px;
+
+
+}
+
+a {
+    text-decoration: none;
+    font-size: 16px;
+
+}
+
+#bottom-nepal {
+    font-size: 12px;
+}
